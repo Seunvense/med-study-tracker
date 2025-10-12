@@ -1,0 +1,131 @@
+{
+	"info": {
+		"_postman_id": "03e25955-a309-4d67-923a-d24532e4b4e9",
+		"name": "Med Study Tracker API",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "35239262"
+	},
+	"item": [
+		{
+			"name": "http://127.0.0.1:8000/students/\n",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"full_name\": \"Jane Smith\",\r\n  \"email\": \"jane.smith@medschool.edu\",\r\n  \"enrollment_year\": 2024\r\n}\r\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://127.0.0.1:8000/students/\n",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "8000",
+					"path": [
+						"students",
+						"\n"
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "http://127.0.0.1:8000/students/",
+					"originalRequest": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"full_name\": \"Jane Smith\",\r\n  \"email\": \"jane.smith@medschool.edu\",\r\n  \"enrollment_year\": 2024\r\n}\r\n",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://127.0.0.1:8000/students/\n",
+							"protocol": "http",
+							"host": [
+								"127",
+								"0",
+								"0",
+								"1"
+							],
+							"port": "8000",
+							"path": [
+								"students",
+								"\n"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": null,
+					"header": [
+						{
+							"key": "date",
+							"value": "Sat, 11 Oct 2025 15:47:39 GMT"
+						},
+						{
+							"key": "server",
+							"value": "uvicorn"
+						},
+						{
+							"key": "content-length",
+							"value": "99"
+						},
+						{
+							"key": "content-type",
+							"value": "application/json"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"full_name\": \"Jane Smith\",\n    \"email\": \"jane.smith@medschool.edu\",\n    \"enrollment_year\": 2024,\n    \"student_id\": 3\n}"
+				}
+			]
+		},
+		{
+			"name": "Get All Students",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "Get Student by ID",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://127.0.0.1:8000/students/1\n",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "8000",
+					"path": [
+						"students",
+						"1\n"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
